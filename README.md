@@ -33,7 +33,7 @@
 
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
-flowchart LR
+flowchart TD
     A[.obj 파일] --> B[v · vt · vn · f 파싱]
     B --> C[오목 다각형 삼각화]
     C --> D[그룹 · 머티리얼별 정렬]
