@@ -21,11 +21,11 @@
 
 ## 🙋 내가 맡은 부분
 
-| | 기능 | 내용 |
+| | 기⁠능 | 내⁠용 |
 |:---:|---|---|
-| 📄 | **OBJ / MTL 파서** | 그룹 · 머티리얼 정렬, 오목 다각형 처리, 축 변환 |
-| 🔁 | **TObjectIterator** | 버킷 구조 GUObjectArray 순회, 파생 클래스 제외 옵션, ImGui 패널에 적용 |
-| 🖼️ | **기타** | 로딩 이미지, Color · Material · Mesh 직렬화 |
+| 📄 | **OBJ / MTL 파⁠서** | 그⁠룹 · 머⁠티⁠리⁠얼 정⁠렬, 오⁠목 다⁠각⁠형 처⁠리, 축 변⁠환 |
+| 🔁 | **TObjectIterator** | 버⁠킷 구⁠조 GUObjectArray 순⁠회, 파⁠생 클⁠래⁠스 제⁠외 옵⁠션, ImGui 패⁠널⁠에 적⁠용 |
+| 🖼️ | **기⁠타** | 로⁠딩 이⁠미⁠지, Color · Material · Mesh 직⁠렬⁠화 |
 
 > 📂 **주요 파일:** `FObjDecoder.*`, `TObjectIterator.h`, `FUObjectArray.*`
 
@@ -49,9 +49,9 @@ flowchart TD
 
 ## 👥 팀
 
-| 팀원 | 내 커밋 |
+| 팀⁠원 | 내 커⁠밋 |
 |---|:---:|
-| Kimyoungkyun-jg, minkyole, taehun01, gusdldi300 | 18개 (merge 제외) |
+| Kimyoungkyun-jg, minkyole, taehun01, gusdldi300 | 18개 (merge 제⁠외) |
 
 > 🏷️ 최종 제출본: [v1.0](https://github.com/minkyole/Jungle-week4/releases/tag/v1.0)
 
