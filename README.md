@@ -34,13 +34,13 @@
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart TD
-    A[.obj 파일] --> B[v · vt · vn · f 파싱]
-    B --> C[오목 다각형 삼각화]
-    C --> D[그룹 · 머티리얼별 정렬]
+    A[.obj 파일] --> B[v · vt · vn ·<br/>f 파싱]
+    B --> C[오목 다각형<br/>삼각화]
+    C --> D[그룹 ·<br/>머티리얼별<br/>정렬]
     E[.mtl 파일] --> F[머티리얼 파싱]
     D --> G[축 변환]
     F --> G
-    G --> H[StaticMesh 생성]
+    G --> H[StaticMesh<br/>생성]
 ```
 
 ## 🚀 빌드 및 실행
