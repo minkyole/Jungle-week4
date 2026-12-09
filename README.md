@@ -32,6 +32,7 @@
 ## 🔁 동작 흐름
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart LR
     A[.obj 파일] --> B[v · vt · vn · f 파싱]
     B --> C[오목 다각형 삼각화]
